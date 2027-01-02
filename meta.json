@@ -1,0 +1,576 @@
+{
+ "geradoEm": "2027-01-02T11:22:33Z",
+ "geradoEmBrasilia": "02/01/2027 08:22",
+ "total": 466,
+ "tamanhoJsonBytes": 378810,
+ "duracaoSegundos": 2808,
+ "porModalidade": {
+  "Leilão - Eletrônico": 50,
+  "Concurso": 11,
+  "Concorrência - Eletrônica": 50,
+  "Concorrência - Presencial": 50,
+  "Pregão - Eletrônico": 50,
+  "Pregão - Presencial": 50,
+  "Dispensa": 50,
+  "Inexigibilidade": 18,
+  "Manifestação de Interesse": 19,
+  "Pré-qualificação": 50,
+  "Credenciamento": 50,
+  "Leilão - Presencial": 18
+ },
+ "semLink": 299,
+ "paginasComFalha": [],
+ "modalidadesDesatualizadas": [],
+ "topUsuarios": [
+  [
+   "Compras.gov.br",
+   62
+  ],
+  [
+   "UMUPP",
+   38
+  ],
+  [
+   "Secretaria do Planejamento e Gestão do Ceará",
+   24
+  ],
+  [
+   "Elotech Gestão Pública Ltda",
+   24
+  ],
+  [
+   "Betha Sistemas",
+   22
+  ],
+  [
+   "Governançabrasil Tecnologia e Gestão em Serviços",
+   20
+  ],
+  [
+   "IPM Sistemas",
+   19
+  ],
+  [
+   "Licitar Digital - Plataforma de Licitações Online",
+   19
+  ],
+  [
+   "CONAM Consultoria em Administração Municipal",
+   14
+  ],
+  [
+   "BAHIA SECRETARIA DA ADMINISTRACAO",
+   11
+  ],
+  [
+   "Megasoft Informática",
+   10
+  ],
+  [
+   "Contratosgov Sistemas",
+   10
+  ],
+  [
+   "Prodata Informática",
+   9
+  ],
+  [
+   "Fiorilli Software",
+   8
+  ],
+  [
+   "Licitanet Licitações Eletrônicas LTDA",
+   8
+  ],
+  [
+   "CENTI",
+   7
+  ],
+  [
+   "ECustomize Consultoria em Software S.A",
+   7
+  ],
+  [
+   "BLL Compras",
+   7
+  ],
+  [
+   "Planejar Consultores Associados Ltda",
+   7
+  ],
+  [
+   "E & L PRODUCOES DE SOFTWARE LTDA",
+   7
+  ],
+  [
+   "Equiplano Sistemas LTDA / Equiplano Sistemas",
+   6
+  ],
+  [
+   "Licita + Brasil",
+   6
+  ],
+  [
+   "SMARAPD INFORMATICA LTDA",
+   6
+  ],
+  [
+   "Compras Pará",
+   6
+  ],
+  [
+   "BR Conectado",
+   4
+  ],
+  [
+   "Bolsa Nacional De Compras - BNC",
+   4
+  ],
+  [
+   "LicitaCon - TCE-RS",
+   4
+  ],
+  [
+   "Sigep - Sistemas Integrados",
+   4
+  ],
+  [
+   "EMBRAS - EMPRESA BRASILEIRA DE TECNOLOGIA LTDA",
+   3
+  ],
+  [
+   "Instituto Municipal de Administração Pública - IMAP",
+   3
+  ],
+  [
+   "SH3 Informática Ltda.",
+   3
+  ],
+  [
+   "CECAM - Consultoria Econômica, Contábil e Administrativa Municipal",
+   3
+  ],
+  [
+   "J BRASIL SISTEMAS LTDA",
+   3
+  ],
+  [
+   "Portal de Compras do Estado de Minas Gerais",
+   3
+  ],
+  [
+   "HLH Assessoria e Consultoria Ltda",
+   3
+  ],
+  [
+   "STARTGOV SOLUCOES EM TECNOLOGIA LTDA",
+   3
+  ],
+  [
+   "TOP DOWN CONSULTORIA LTDA",
+   3
+  ],
+  [
+   "Santa Catarina Tribunal de Justiça/Tribunal de Justiça do Estado de Santa Catarina",
+   3
+  ],
+  [
+   "Centro Eletrônico Bancário Industrial LTDA",
+   3
+  ],
+  [
+   "MUNICIPIO DE TAQUARA",
+   3
+  ],
+  [
+   "Tecnosweb - Tecnologia de Gestão",
+   2
+  ],
+  [
+   "GEMMAP SISTEMAS LTDA EPP",
+   2
+  ],
+  [
+   "DBseller Serviços de Informática",
+   2
+  ],
+  [
+   "System Desenvolvimento de Software",
+   2
+  ],
+  [
+   "Informática de Municípios Associados S/A – IMA",
+   2
+  ],
+  [
+   "digifred sistemas de informação ltda",
+   2
+  ],
+  [
+   "SISLOG - Sistema de Logística de Goiás",
+   2
+  ],
+  [
+   "Moderna Sistema de Inovação Limitada",
+   2
+  ],
+  [
+   "MUNICIPIO DE FORTALEZA - PREFEITURA MUNICIPAL DE FORTALEZA",
+   2
+  ],
+  [
+   "AZ INFORMATICA LTDA",
+   2
+  ],
+  [
+   "MUNICÍPIO DE NÃO-ME-TOQUE",
+   2
+  ],
+  [
+   "JL Alves Gestão",
+   2
+  ],
+  [
+   "CDZ Tecnologia da Informação LTDA",
+   2
+  ],
+  [
+   "Memory Projetos e Desenvolvimento de Sistemas LTDA",
+   1
+  ],
+  [
+   "Sts Informatica Ltda / Sts Informatica",
+   1
+  ],
+  [
+   "SECRETARIA MUNICIPAL DE ADMINISTRACAO, PLANEJAMENTO E GESTAO",
+   1
+  ],
+  [
+   "Sisvetor Informática Ltda",
+   1
+  ],
+  [
+   "Prefeitura Municipal do Rio Grande",
+   1
+  ],
+  [
+   "INTER - TEC SOLUCOES EM SOFTWARE LTDA",
+   1
+  ],
+  [
+   "Coplan - Consultoria E Planejamento Eireli",
+   1
+  ],
+  [
+   "EDDYDATA SERVICOS DE INFORMATICA LTDA",
+   1
+  ],
+  [
+   "NEXO APOIO EM ADMINISTRACAO DE LEILOES LTDA",
+   1
+  ],
+  [
+   "Plataforma Leilões Judiciais",
+   1
+  ],
+  [
+   "SONNER SISTEMAS DE INFORMATICA LTDA",
+   1
+  ],
+  [
+   "PROCERGS - CENTRO DE TECNOLOGIA DA INFORMACAO E COMUNICACAO DO ESTADO DO RIO GRANDE DO SUL S.A.",
+   1
+  ],
+  [
+   "Município de São José dos Campos",
+   1
+  ],
+  [
+   "PRESCON INFORMATICA ASSESSORIA LTDA.",
+   1
+  ],
+  [
+   "Diretriz informatica eireli",
+   1
+  ],
+  [
+   "EMPRO TECNOLOGIA E INFORMACAO",
+   1
+  ],
+  [
+   "Abase Sistemas",
+   1
+  ],
+  [
+   "ASSESI BRASIL",
+   1
+  ],
+  [
+   "SUDOESTE INFORMATICA E CONSULTORIA LTDA",
+   1
+  ],
+  [
+   "Novo BBMNET Licitações",
+   1
+  ],
+  [
+   "VendasGov",
+   1
+  ],
+  [
+   "Secretaria de Estado da Administração de Santa Catarina",
+   1
+  ],
+  [
+   "IBDM Modernização Assessoria e Consultoria",
+   1
+  ],
+  [
+   "Secretaria Municipal De Administração, Planejamento E Gestão",
+   1
+  ],
+  [
+   "Agili Software Brasil Ltda",
+   1
+  ],
+  [
+   "Pública Tecnologia Ltda.",
+   1
+  ],
+  [
+   "J J S SILVA -  MULTIPUBLIK",
+   1
+  ]
+ ],
+ "topDominios": [
+  [
+   "cnetmobile.estaleiro.serpro.gov.br",
+   36
+  ],
+  [
+   "(vazio)",
+   26
+  ],
+  [
+   "app2.licitardigital.com.br",
+   12
+  ],
+  [
+   "licitanet.com.br",
+   8
+  ],
+  [
+   "bllcompras.com",
+   7
+  ],
+  [
+   "licitamaisbrasil.com.br",
+   6
+  ],
+  [
+   "www.portaldecompraspublicas.com.br",
+   5
+  ],
+  [
+   "go.centi.com.br",
+   4
+  ],
+  [
+   "app2.ammlicita.org.br",
+   4
+  ],
+  [
+   "bnccompras.com",
+   4
+  ],
+  [
+   "portal.tce.rs.gov.br",
+   4
+  ],
+  [
+   "www1.compras.mg.gov.br",
+   3
+  ],
+  [
+   "pncpmap.jelastic.saveincloud.net",
+   2
+  ],
+  [
+   "compras.sepog.fortaleza.ce.gov.br",
+   2
+  ],
+  [
+   "sei.mi.gov.br",
+   2
+  ],
+  [
+   "nazario.megasofttransparencia.com.br",
+   1
+  ],
+  [
+   "vilapropicio.megasofttransparencia.com.br",
+   1
+  ],
+  [
+   "coronelxavierchaves.licitapp.com.br",
+   1
+  ],
+  [
+   "www.licitaaap.com.br",
+   1
+  ],
+  [
+   "jussara.megasofttransparencia.com.br",
+   1
+  ],
+  [
+   "amorinopolis.megasofttransparencia.com.br",
+   1
+  ],
+  [
+   "corregodoouro.megasofttransparencia.com.br",
+   1
+  ],
+  [
+   "www.gp.srv.br",
+   1
+  ],
+  [
+   "protocolo.presidencia.gov.br",
+   1
+  ],
+  [
+   "sei.prefeitura.sp.gov.br",
+   1
+  ],
+  [
+   "campinas.sp.gov.br",
+   1
+  ],
+  [
+   "www.vincoleiloes.com.br",
+   1
+  ],
+  [
+   "gilsonleiloes.com.br",
+   1
+  ],
+  [
+   "bordadamata.mg.gov.br",
+   1
+  ],
+  [
+   "caboverde-scpi.sigmix.net",
+   1
+  ],
+  [
+   "ouvidor.megasofttransparencia.com.br",
+   1
+  ],
+  [
+   "www.compras.rs.gov.br",
+   1
+  ],
+  [
+   "servicos.sjc.sp.gov.br",
+   1
+  ],
+  [
+   "compras.campogrande.ms.gov.br",
+   1
+  ],
+  [
+   "bomjardimdegoias.megasofttransparencia.com.br",
+   1
+  ],
+  [
+   "imaq.diretriz.net",
+   1
+  ],
+  [
+   "compras.empro.com.br",
+   1
+  ],
+  [
+   "buritidegoias.megasofttransparencia.com.br",
+   1
+  ],
+  [
+   "saojoaodelrei.licitapp.com.br",
+   1
+  ],
+  [
+   "imoveis.vendasgov.serpro.gov.br",
+   1
+  ],
+  [
+   "compras.manaus.am.gov.br",
+   1
+  ],
+  [
+   "documentos.cff.org.br",
+   1
+  ],
+  [
+   "transparencia.agilicloud.com.br",
+   1
+  ],
+  [
+   "www.eprotocolo.pr.gov.br",
+   1
+  ],
+  [
+   "sei.caubr.gov.br",
+   1
+  ],
+  [
+   "sti.imperatriz.ma.gov.br",
+   1
+  ],
+  [
+   "sei.turismo.gov.br",
+   1
+  ],
+  [
+   "www.gov.br",
+   1
+  ],
+  [
+   "gestaopublica.indiara.bsit-br.com.br",
+   1
+  ],
+  [
+   "www.portaldecomprasapicumacu.com.br",
+   1
+  ],
+  [
+   "portaldecompraspublicas.com.br",
+   1
+  ],
+  [
+   "condergdivinolandia.geosiap.net.br",
+   1
+  ],
+  [
+   "www.comprasjoselandiama.com.br",
+   1
+  ],
+  [
+   "www.comprassaojoaodospatosma.com.br",
+   1
+  ],
+  [
+   "app2-compras.licitapacodolumiarma.com.br",
+   1
+  ],
+  [
+   "www.peintegrado.pe.gov.br",
+   1
+  ],
+  [
+   "www.compras.rj.gov.br",
+   1
+  ]
+ ]
+}
